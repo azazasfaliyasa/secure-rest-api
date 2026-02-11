@@ -4,7 +4,7 @@ const express = require('express')
 const helmet = require('helmet')
 const pool = require('./utils/db')
 
-const authRoutes = require('./routes/auth')
+const authRoutes = require('./routes/auth.routes.js')
 const requireAuth = require('./middlewares/auth')
 const requireRole = require('./middlewares/role')
 const {
